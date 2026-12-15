@@ -6,21 +6,20 @@ Sistem Informasi Manajemen Inventaris Alat Tulis Kantor berbasis web. Dibuat unt
 
 Aplikasi ini mengelola data barang, kategori, dan supplier, mencatat stok masuk dan keluar, menampilkan dashboard dengan grafik, serta memberi rekomendasi barang yang perlu dibeli lagi. Penjelasan lengkap tentang rancangan, informasi, fitur, dan desain database ada di [`perencanaan.md`](PERENCANAAN.md).
 
-## Identitas Tim
+## Tim
 
-| Keterangan | Isi |
-|---|---|
-| Nama tim | Nama Timnya Apa |
-| Mata kuliah | Pemrograman Web |
-| Pilihan soal | No. 1, Inventory Management |
-| Nama aplikasi | SIMATK |
-
-Anggota tim:
+Team Name: Nama Timnya Apa
 
 | Nama | NIM |
 |---|---|
 | Sanchia Revana Koasasi | 5025251060 |
 | Mas Ayu Lana Afiah | 5025251064 |
+
+## Source Code & Deployment
+
+[**Source Code**](atk/)
+<br>
+[**SIMATK Website**](https://pemrogramanweb-z87j.ethiodeploy.app/)
 
 ## Landing Page
 
